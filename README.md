@@ -1,3 +1,5 @@
+
+
 ## React Native Boilerplate
 
 - add justs and airbnb enzyme as tests
@@ -8,4 +10,4 @@
 
 ## how to use
 
-- use yo react-native
+- use `npm start`
